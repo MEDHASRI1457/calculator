@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>FD Calculator</title>
+		<link rel="stylesheet" href="design.css">
+	</head>
+	<body>
+		<main class="container">
+			<h1>Fixed Deposit (FD) Calculator</h1>
+
+			<section class="control">
+				<label>Interest: <span id="interestVal">7.5%</span></label>
+				<input id="interest" type="range" min="0" max="15" step="0.1" value="7.5">
+			</section>
+
+			<section class="control">
+				<label>Amount: <span id="amountVal">50,000</span></label>
+				<input id="amount" type="range" min="5000" max="1000000" step="1000" value="50000">
+			</section>
+
+			<section class="control">
+				<label>Duration (years): <span id="durationVal">5</span></label>
+				<input id="duration" type="range" min="3" max="8" step="1" value="5">
+			</section>
+
+			<div class="buttons">
+				<button id="calcBtn">Calculate</button>
+				<button id="finalBtn">Final Answer</button>
+			</div>
+
+			<section class="results">
+				<div id="calcOutput" class="card" aria-live="polite"></div>
+				<div id="finalOutput" class="card highlight" aria-live="polite"></div>
+			</section>
+		</main>
+
+		<script src="code.js"></script>
+	</body>
+</html>
+
